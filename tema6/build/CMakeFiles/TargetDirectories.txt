@@ -1,0 +1,3 @@
+C:/Users/raulo/Desktop/tema6/build/CMakeFiles/tema.dir
+C:/Users/raulo/Desktop/tema6/build/CMakeFiles/edit_cache.dir
+C:/Users/raulo/Desktop/tema6/build/CMakeFiles/rebuild_cache.dir
